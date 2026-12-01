@@ -23,6 +23,11 @@
         {"id": "sequencia_lacunas", "title": "Sequência com lacunas", "dynamic": "trem_numeros", "ages": ["fourFive", "six", "sevenTen"], "narration": "st_sequencia_lacunas", "backlog": "US97", "params": {"gaps": 2, "length": 6}},
         {"id": "quadro_100", "title": "Quadro do 1 ao 100", "dynamic": "quadro_100", "ages": ["six", "sevenTen"], "narration": "st_quadro_100", "backlog": "US99", "params": {}},
         {"id": "conta_quadro", "title": "Conta no quadro", "dynamic": "conta_quadro", "ages": ["six", "sevenTen"], "narration": "st_conta_quadro", "backlog": "US94", "params": {}},
+        {"id": "dedos", "title": "Conte nos dedos", "dynamic": "dedos", "ages": ["twoThree", "fourFive"], "narration": "st_dedos", "backlog": "US104", "params": {}},
+        {"id": "opostos", "title": "Opostos da mata", "dynamic": "opostos", "ages": ["twoThree", "fourFive", "six"], "narration": "st_opostos", "backlog": "US103", "params": {}},
+        {"id": "feirinha", "title": "Feirinha", "dynamic": "feirinha", "ages": ["fourFive", "six", "sevenTen"], "narration": "st_feirinha", "backlog": "US92", "params": {}},
+        {"id": "macaco_comeu", "title": "O macaco-prego comeu!", "dynamic": "macaco_comeu", "ages": ["six", "sevenTen"], "narration": "st_macaco_comeu", "backlog": "US93", "params": {}},
+        {"id": "cachos_10", "title": "Cachos de 10", "dynamic": "cachos_10", "ages": ["six", "sevenTen"], "narration": "st_cachos_10", "backlog": "US98", "params": {}},
         {"id": "bonus_cestas", "title": "Qual cesta tem mais?", "dynamic": "comparar_quantidades", "ages": ["twoThree", "fourFive", "six", "sevenTen"], "narration": "st_bonus_cestas", "backlog": "BONUS1", "bonus": true, "params": {"max": 10}},
         {"id": "bonus_trem", "title": "Trem dos números relâmpago", "dynamic": "trem_numeros", "ages": ["fourFive", "six", "sevenTen"], "narration": "st_bonus_trem", "backlog": "BONUS2", "bonus": true, "params": {"flash": true, "length": 6}}
       ]

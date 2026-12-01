@@ -1,11 +1,11 @@
 {
  "schemaVersion": 1,
- "contentVersion": 202612010846,
+ "contentVersion": 202612011140,
  "files": [
   {
    "path": "content/falas.json",
-   "sha256": "a72294ab6ecd49909752469570ca4e4685e6233df176e01453279777357093f4",
-   "bytes": 44627
+   "sha256": "4bcc60ce2f19d4832ee4098113ca7c642737b9c1abb5f8deb89e0e22fe43ec7b",
+   "bytes": 46602
   },
   {
    "path": "content/perguntas_boto.json",
@@ -19,8 +19,8 @@
   },
   {
    "path": "content/worlds.json",
-   "sha256": "74fd982c948339e6517a93178ba83bd4cebab9b4756c976c6101ea101560d8ed",
-   "bytes": 11432
+   "sha256": "58d3268fb0cbe22dbd95ea8e2f7f0b2c81d0731dae96b526de86da087c40a20d",
+   "bytes": 12307
   },
   {
    "path": "art/boto/ariranha.svg",
@@ -51,6 +51,26 @@
    "path": "art/boto/terra.svg",
    "sha256": "285b7ba7d5e9bd2454331ec5d5668e81462d1f31e672bd59d808ad6c3251180b",
    "bytes": 844
+  },
+  {
+   "path": "art/caipora/barraca.svg",
+   "sha256": "7f9803376484da12759ee897b149fabc6affa57a7e0bcbbdb8a2c7432e717e7d",
+   "bytes": 758
+  },
+  {
+   "path": "art/caipora/cacho_banana.svg",
+   "sha256": "4936f180f04169210418298c4d523f7f0b74d8c0a00c2ca1ace228f93f05ae24",
+   "bytes": 3773
+  },
+  {
+   "path": "art/caipora/cesta.svg",
+   "sha256": "8c5ccc38fd49f26272541f24cf44902b292be6f41c8f5e17d60bb2b28bc142eb",
+   "bytes": 744
+  },
+  {
+   "path": "art/caipora/macaco_prego.svg",
+   "sha256": "ed57fec75e1ffa5428239d6097adf57d4d1b8a30b4f126d2cf8524d5b10bf00f",
+   "bytes": 1481
   },
   {
    "path": "art/cenas/bau.svg",
