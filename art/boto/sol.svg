@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
-<g stroke="#F2B824" stroke-width="10" stroke-linecap="round">
-<path d="M100 100 L 100 14" transform="rotate(0 100 100)" stroke-dasharray="0 58 28"/><path d="M100 100 L 100 14" transform="rotate(30 100 100)" stroke-dasharray="0 58 28"/><path d="M100 100 L 100 14" transform="rotate(60 100 100)" stroke-dasharray="0 58 28"/><path d="M100 100 L 100 14" transform="rotate(90 100 100)" stroke-dasharray="0 58 28"/><path d="M100 100 L 100 14" transform="rotate(120 100 100)" stroke-dasharray="0 58 28"/><path d="M100 100 L 100 14" transform="rotate(150 100 100)" stroke-dasharray="0 58 28"/><path d="M100 100 L 100 14" transform="rotate(180 100 100)" stroke-dasharray="0 58 28"/><path d="M100 100 L 100 14" transform="rotate(210 100 100)" stroke-dasharray="0 58 28"/><path d="M100 100 L 100 14" transform="rotate(240 100 100)" stroke-dasharray="0 58 28"/><path d="M100 100 L 100 14" transform="rotate(270 100 100)" stroke-dasharray="0 58 28"/><path d="M100 100 L 100 14" transform="rotate(300 100 100)" stroke-dasharray="0 58 28"/><path d="M100 100 L 100 14" transform="rotate(330 100 100)" stroke-dasharray="0 58 28"/>
-</g>
-<circle cx="100" cy="100" r="54" fill="#FFC93C" stroke="#E0A020" stroke-width="3"/>
-<path d="M138 62 A 54 54 0 0 1 62 138 A 58 58 0 0 0 138 62 Z" fill="#F2B824"/>
-<circle cx="80" cy="80" r="14" fill="#FFE28A"/>
-</svg>
