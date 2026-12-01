@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "lists": {
+    "dancar": "Para dançar",
+    "relaxar": "Para relaxar"
+  },
+  "tracks": [
+    { "id": "tema_caipora", "title": "Na Floresta da Caipora", "mascot": "caipora", "list": "dancar" },
+    { "id": "tema_iara", "title": "Pingo, pingo, plá", "mascot": "iara", "list": "dancar" },
+    { "id": "tema_boto", "title": "Pergunta do Boto", "mascot": "boto", "list": "dancar" },
+    { "id": "tema_boitata", "title": "Trilha de Luz", "mascot": "boitata", "list": "dancar" },
+    { "id": "tema_tuim", "title": "Bip bip, bip bop", "mascot": "tuim", "list": "dancar" },
+    { "id": "musica_espacial", "title": "Zum, zum, lá vai o Tuim", "mascot": "tuim", "list": "dancar" },
+    { "id": "musica_bonus_caipora", "title": "Forró da Caipora", "mascot": "caipora", "list": "dancar" },
+    { "id": "musica_bonus_tuim", "title": "Rock do Tuim", "mascot": "tuim", "list": "dancar" },
+    { "id": "musica_floresta", "title": "Floresta tranquila", "mascot": "caipora", "list": "relaxar" },
+    { "id": "musica_cachoeira", "title": "Água da cachoeira", "mascot": "iara", "list": "relaxar" },
+    { "id": "musica_trilha", "title": "Vaga-lumes", "mascot": "boitata", "list": "relaxar" },
+    { "id": "musica_mapa", "title": "Passeio pela ilha", "mascot": "caipora", "list": "relaxar" }
+  ]
+}

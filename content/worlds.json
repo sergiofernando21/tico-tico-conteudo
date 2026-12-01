@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "worlds": [
+    {
+      "id": "floresta",
+      "title": "Floresta da Caipora",
+      "mascot": "caipora",
+      "color": "#2E8B57",
+      "narration": "mundo_floresta",
+      "stations": [
+        {"id": "pre_escrita", "title": "Rabiscos da mata", "dynamic": "tracado_pre_escrita", "ages": ["twoThree", "fourFive"], "narration": "st_pre_escrita", "backlog": "US29", "params": {"strokes": ["linha", "curva", "zigue_zague"]}},
+        {"id": "toque_numero", "title": "Ache o número", "dynamic": "reconhecer_numero", "ages": ["twoThree", "fourFive"], "narration": "st_toque_numero", "backlog": "US16", "params": {"min": 0, "max": 10, "options": 3}},
+        {"id": "contar_frutas", "title": "Conte as frutas", "dynamic": "contar_objetos", "ages": ["twoThree", "fourFive", "six", "sevenTen"], "narration": "st_contar_frutas", "backlog": "US17", "params": {"min": 1, "max": 10, "object": "frutas_sorteadas"}},
+        {"id": "ninho_ovos", "title": "Ninho dos ovos", "dynamic": "ninho_ovos", "ages": ["twoThree", "fourFive"], "narration": "st_ninho_ovos", "backlog": "US77", "params": {"level1Max": 5, "level2Max": 10}},
+        {"id": "sombra", "title": "Qual é a sombra?", "dynamic": "sombra", "ages": ["twoThree", "fourFive"], "narration": "st_sombra", "backlog": "US80", "params": {}},
+        {"id": "quebra_cabeca", "title": "Quebra-cabeça da mata", "dynamic": "quebra_cabeca", "ages": ["twoThree", "fourFive", "six", "sevenTen"], "narration": "st_quebra_cabeca", "backlog": "US81", "params": {}},
+        {"id": "trilha_pegadas", "title": "Trilha de pegadas", "dynamic": "trilha_pegadas", "ages": ["fourFive", "six", "sevenTen"], "narration": "st_trilha_pegadas", "backlog": "US78", "params": {"from": 1, "to": 10}},
+        {"id": "rimas", "title": "Rimas da Caipora", "dynamic": "rimas", "ages": ["fourFive", "six", "sevenTen"], "narration": "st_rimas", "backlog": "US70", "params": {}},
+        {"id": "vogais", "title": "As vogais", "dynamic": "reconhecer_letra", "ages": ["fourFive", "six", "sevenTen"], "narration": "st_vogais", "backlog": "US23", "params": {"letters": ["A", "E", "I", "O", "U"]}},
+        {"id": "tracar", "title": "Traçar com o dedo", "dynamic": "tracado", "ages": ["fourFive", "six", "sevenTen"], "narration": "st_tracar", "backlog": "US28", "params": {"glyphs": ["1", "2", "3", "A", "E", "I", "O", "U"]}},
+        {"id": "bingo", "title": "Bingo da floresta", "dynamic": "bingo", "ages": ["fourFive", "six", "sevenTen"], "narration": "st_bingo", "backlog": "US33", "params": {"leagues": [[1, 10], [11, 20], [21, 30]]}},
+        {"id": "trem_numeros", "title": "Trem dos números", "dynamic": "trem_numeros", "ages": ["fourFive", "six", "sevenTen"], "narration": "st_trem_numeros", "backlog": "US96", "params": {}},
+        {"id": "sequencia_lacunas", "title": "Sequência com lacunas", "dynamic": "trem_numeros", "ages": ["fourFive", "six", "sevenTen"], "narration": "st_sequencia_lacunas", "backlog": "US97", "params": {"gaps": 2, "length": 6}},
+        {"id": "quadro_100", "title": "Quadro do 1 ao 100", "dynamic": "quadro_100", "ages": ["six", "sevenTen"], "narration": "st_quadro_100", "backlog": "US99", "params": {}},
+        {"id": "conta_quadro", "title": "Conta no quadro", "dynamic": "conta_quadro", "ages": ["six", "sevenTen"], "narration": "st_conta_quadro", "backlog": "US94", "params": {}},
+        {"id": "bonus_cestas", "title": "Qual cesta tem mais?", "dynamic": "comparar_quantidades", "ages": ["twoThree", "fourFive", "six", "sevenTen"], "narration": "st_bonus_cestas", "backlog": "BONUS1", "bonus": true, "params": {"max": 10}},
+        {"id": "bonus_trem", "title": "Trem dos números relâmpago", "dynamic": "trem_numeros", "ages": ["fourFive", "six", "sevenTen"], "narration": "st_bonus_trem", "backlog": "BONUS2", "bonus": true, "params": {"flash": true, "length": 6}}
+      ]
+    },
+    {
+      "id": "cachoeira",
+      "title": "Cachoeira Cantante",
+      "mascot": "iara",
+      "color": "#3949AB",
+      "narration": "mundo_cachoeira",
+      "stations": [
+        {"id": "forte_fraco", "title": "Forte ou fraco?", "dynamic": "contrastes", "ages": ["twoThree", "fourFive"], "narration": "st_forte_fraco", "backlog": "US108", "params": {"soundFocus": true}},
+        {"id": "toque_junto", "title": "Toque junto", "dynamic": "toque_junto", "ages": ["twoThree", "fourFive", "six", "sevenTen"], "narration": "st_toque_junto", "backlog": "US107", "params": {"soundFocus": true}},
+        {"id": "qual_instrumento", "title": "Que instrumento é esse?", "dynamic": "qual_instrumento", "ages": ["fourFive", "six", "sevenTen"], "narration": "st_qual_instrumento", "backlog": "US106", "params": {"soundFocus": true}},
+        {"id": "igual_diferente", "title": "Igual ou diferente?", "dynamic": "igual_diferente", "ages": ["fourFive", "six"], "narration": "st_igual_diferente", "backlog": "US109", "params": {"soundFocus": true}},
+        {"id": "conchas", "title": "Conchas cantantes", "dynamic": "conchas", "ages": ["fourFive", "six", "sevenTen"], "narration": "st_conchas", "backlog": "US142", "params": {"soundFocus": true}},
+        {"id": "palmas_iara", "title": "Palmas das sílabas", "dynamic": "bater_silabas", "ages": ["fourFive", "six", "sevenTen"], "narration": "st_palmas_iara", "backlog": "US143", "params": {"maxSyllables": 4}}
+      ]
+    },
+    {
+      "id": "ilha",
+      "title": "Ilha das Curiosidades",
+      "mascot": "boto",
+      "color": "#EC8DB4",
+      "narration": "mundo_ilha",
+      "stations": [
+        {"id": "qual_destes", "title": "Qual destes?", "dynamic": "boto_quiz", "ages": ["fourFive", "six"], "narration": "st_qual_destes", "backlog": "US110", "params": {"mode": "qual"}},
+        {"id": "cartas_boto", "title": "Cartas \"Você sabia?\"", "dynamic": "boto_cartas", "ages": ["fourFive", "six", "sevenTen"], "narration": "st_cartas_boto", "backlog": "US113", "params": {}},
+        {"id": "verdade_mentira", "title": "Verdade ou mentira?", "dynamic": "boto_quiz", "ages": ["six", "sevenTen"], "narration": "st_verdade_mentira", "backlog": "US111", "params": {"mode": "vf"}},
+        {"id": "rodada_tranquila", "title": "Rodada tranquila", "dynamic": "boto_quiz", "ages": ["fourFive", "six", "sevenTen"], "narration": "st_rodada_tranquila", "backlog": "US112", "params": {"mode": "tranquila"}},
+        {"id": "quem_sou_eu", "title": "Quem sou eu?", "dynamic": "boto_quem", "ages": ["fourFive", "six", "sevenTen"], "narration": "st_quem_sou_eu", "backlog": "US149", "params": {}},
+        {"id": "coloque_ordem", "title": "Coloque em ordem", "dynamic": "boto_ordem", "ages": ["six", "sevenTen"], "narration": "st_coloque_ordem", "backlog": "US150", "params": {}},
+        {"id": "multipla_boto", "title": "Múltipla escolha", "dynamic": "boto_quiz", "ages": ["sevenTen"], "narration": "st_multipla_boto", "backlog": "US148", "params": {"mode": "multipla"}},
+        {"id": "bonus_relampago", "title": "Rodada relâmpago", "dynamic": "boto_quiz", "ages": ["six", "sevenTen"], "narration": "st_bonus_relampago", "backlog": "US152", "bonus": true, "params": {"mode": "relampago"}}
+      ]
+    },
+    {
+      "id": "trilha",
+      "title": "Trilha de Luz",
+      "mascot": "boitata",
+      "color": "#C62828",
+      "narration": "mundo_trilha",
+      "stations": [
+        {"id": "pinta_toque", "title": "Pinta-toque", "dynamic": "pinta_toque", "ages": ["twoThree", "fourFive", "six", "sevenTen"], "narration": "st_pinta_toque", "backlog": "US114", "params": {}},
+        {"id": "fogo_desenha", "title": "O fogo desenha", "dynamic": "fogo_desenha", "ages": ["twoThree", "fourFive"], "narration": "st_fogo_desenha", "backlog": "US115", "params": {}},
+        {"id": "liga_pontos", "title": "Liga os pontos", "dynamic": "liga_pontos", "ages": ["fourFive", "six", "sevenTen"], "narration": "st_liga_pontos", "backlog": "US116", "params": {}},
+        {"id": "pinte_numeros", "title": "Pinte por números", "dynamic": "pinte_numeros", "ages": ["fourFive", "six"], "narration": "st_pinte_numeros", "backlog": "US117", "params": {}},
+        {"id": "formas", "title": "Desenhe com formas", "dynamic": "formas", "ages": ["fourFive", "six", "sevenTen"], "narration": "st_formas", "backlog": "US158", "params": {}},
+        {"id": "espelho", "title": "Espelho", "dynamic": "grade_arte", "ages": ["fourFive", "six", "sevenTen"], "narration": "st_espelho", "backlog": "US157", "params": {"mode": "espelho"}},
+        {"id": "quadriculado", "title": "Copie no quadriculado", "dynamic": "grade_arte", "ages": ["six", "sevenTen"], "narration": "st_quadriculado", "backlog": "US160", "params": {"mode": "copia"}},
+        {"id": "pinte_conta", "title": "Pinte pela conta", "dynamic": "pinte_numeros", "ages": ["sevenTen"], "narration": "st_pinte_conta", "backlog": "US156", "params": {"mode": "conta"}}
+      ]
+    },
+    {
+      "id": "oficina",
+      "title": "Oficina do Tuim",
+      "mascot": "tuim",
+      "color": "#2BB5B0",
+      "narration": "mundo_oficina",
+      "stations": [
+        {"id": "rotinas", "title": "O que vem primeiro?", "dynamic": "ordenar_rotina", "ages": ["twoThree", "fourFive"], "narration": "st_rotinas", "backlog": "US38", "params": {"cards": 3}},
+        {"id": "receita", "title": "Receita da Caipora", "dynamic": "ordenar_rotina", "ages": ["fourFive", "six", "sevenTen"], "narration": "st_receita", "backlog": "US79", "params": {"cards": 4, "theme": "suco_de_frutas"}},
+        {"id": "setas", "title": "Leve o Tuim até o caju", "dynamic": "setas_tuim", "ages": ["fourFive", "six", "sevenTen"], "narration": "st_setas", "backlog": "US39", "params": {"minCommands": 3, "maxCommands": 6}},
+        {"id": "pinta_pixel", "title": "Pinta-pixel", "dynamic": "grade_arte", "ages": ["fourFive", "six", "sevenTen"], "narration": "st_pinta_pixel", "backlog": "US133", "params": {"mode": "pixel"}},
+        {"id": "separe_regra", "title": "Separe por regra", "dynamic": "separe_regra", "ages": ["fourFive", "six", "sevenTen"], "narration": "st_separe_regra", "backlog": "US140", "params": {}},
+        {"id": "sudoku", "title": "Sudoku de frutas", "dynamic": "sudoku", "ages": ["fourFive", "six", "sevenTen"], "narration": "st_sudoku", "backlog": "US132", "params": {}},
+        {"id": "memoria_regra", "title": "Memória com regra", "dynamic": "memoria_regra", "ages": ["fourFive", "six", "sevenTen"], "narration": "st_memoria_regra", "backlog": "US141", "params": {}},
+        {"id": "torre_cuias", "title": "Torre de cuias", "dynamic": "torre_cuias", "ages": ["six", "sevenTen"], "narration": "st_torre_cuias", "backlog": "US136", "params": {}},
+        {"id": "labirinto", "title": "Labirinto de chaves", "dynamic": "labirinto", "ages": ["six", "sevenTen"], "narration": "st_labirinto", "backlog": "US139", "params": {}},
+        {"id": "quem_mora", "title": "Quem mora onde?", "dynamic": "quem_mora", "ages": ["six", "sevenTen"], "narration": "st_quem_mora", "backlog": "US138", "params": {}},
+        {"id": "bonus_padroes", "title": "Padrões do Tuim", "dynamic": "completar_padrao", "ages": ["twoThree", "fourFive", "six", "sevenTen"], "narration": "st_bonus_padroes", "backlog": "BONUS3", "bonus": true, "params": {"maxLevel": 3}},
+        {"id": "bonus_memoria", "title": "Siga o Tuim", "dynamic": "memoria_tuim", "ages": ["twoThree", "fourFive", "six", "sevenTen"], "narration": "st_bonus_memoria", "backlog": "BONUS4", "bonus": true, "params": {"minLength": 2, "maxLength": 5}}
+      ]
+    }
+  ]
+}
