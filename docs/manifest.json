@@ -1,11 +1,16 @@
 {
  "schemaVersion": 1,
- "contentVersion": 202612011452,
+ "contentVersion": 202612012039,
  "files": [
   {
+   "path": "content/esteira_musicas.json",
+   "sha256": "984fbaaacc4d4241c8878f85a5ac15da1031f29a1f83c3c7c1785756847f018b",
+   "bytes": 1394
+  },
+  {
    "path": "content/falas.json",
-   "sha256": "e0112ab386122789ee02494bc39540fc45f45447ab7645959df5f7e062246374",
-   "bytes": 49149
+   "sha256": "3b156cf5f54ceb4581d3da26ec1d5db5c8fd9b51a106befbb83d4cb3150c1b8e",
+   "bytes": 49925
   },
   {
    "path": "content/perguntas_boto.json",
@@ -19,8 +24,58 @@
   },
   {
    "path": "content/worlds.json",
-   "sha256": "1033167d0a6343a3ead404b42d5c41d46f2888746420756320c3f0585f88be85",
-   "bytes": 13366
+   "sha256": "9ad4f80007e222e9d49f50e396b33127c6c1c21e2c1d0ea7bff333938f738f5f",
+   "bytes": 13551
+  },
+  {
+   "path": "sfx/nota_0.mp3",
+   "sha256": "8f7ec3b03e45b8c0a6300093e02870904d0a9480010f5e7a6cd11cbac28f2715",
+   "bytes": 11643
+  },
+  {
+   "path": "sfx/nota_1.mp3",
+   "sha256": "a71466c76c8c9ffb817ba229dd68442121857cf9c3028f4309236f29c79d7748",
+   "bytes": 11643
+  },
+  {
+   "path": "sfx/nota_2.mp3",
+   "sha256": "b9414164a080b3763b0e00dfc7b2d242836c6f630b3f4246c054594c61515dcf",
+   "bytes": 11643
+  },
+  {
+   "path": "sfx/nota_3.mp3",
+   "sha256": "8f466d067868b94a1473ec7a899ddf5b9d1e113558813e3292f5e6c367120c75",
+   "bytes": 11643
+  },
+  {
+   "path": "sfx/nota_4.mp3",
+   "sha256": "2b7ef1b54320ab94611faeffd67f6789861ab616878f6b4c9c7914b772114a11",
+   "bytes": 11643
+  },
+  {
+   "path": "sfx/nota_5.mp3",
+   "sha256": "b60b45840b73f09735523137188de9817530865968589f6e041def02d1c131bd",
+   "bytes": 11643
+  },
+  {
+   "path": "sfx/nota_6.mp3",
+   "sha256": "03c846ccde7d9576fd048ff2cb36ab501b6f72752f4d0f1238062afabc2340e5",
+   "bytes": 11643
+  },
+  {
+   "path": "sfx/nota_7.mp3",
+   "sha256": "a590db1fc756011bbfcc9e16cfcc0238f10c0e60a8164d8c84bd5501a01d96e9",
+   "bytes": 11643
+  },
+  {
+   "path": "sfx/nota_8.mp3",
+   "sha256": "27557a08d2838c03fd5e44e81641c5faa2ea65c8343bbc279fc4dd9b54f8540a",
+   "bytes": 11643
+  },
+  {
+   "path": "sfx/nota_9.mp3",
+   "sha256": "17ad5e67f3e05f5635f4232d67361e88738a0260c7e9ab6f0c87b410ac0bea2a",
+   "bytes": 11643
   },
   {
    "path": "art/boto/ariranha.svg",

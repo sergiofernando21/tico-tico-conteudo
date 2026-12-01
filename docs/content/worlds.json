@@ -50,6 +50,7 @@
         {"id": "qual_instrumento", "title": "Que instrumento é esse?", "dynamic": "qual_instrumento", "ages": ["fourFive", "six", "sevenTen"], "narration": "st_qual_instrumento", "backlog": "US106", "params": {"soundFocus": true}},
         {"id": "igual_diferente", "title": "Igual ou diferente?", "dynamic": "igual_diferente", "ages": ["fourFive", "six"], "narration": "st_igual_diferente", "backlog": "US109", "params": {"soundFocus": true}},
         {"id": "conchas", "title": "Conchas cantantes", "dynamic": "conchas", "ages": ["fourFive", "six", "sevenTen"], "narration": "st_conchas", "backlog": "US142", "params": {"soundFocus": true}},
+        {"id": "esteira", "title": "Esteira da Iara", "dynamic": "esteira", "ages": ["six", "sevenTen"], "narration": "st_esteira", "backlog": "US146", "params": {"soundFocus": true}},
         {"id": "palmas_iara", "title": "Palmas das sílabas", "dynamic": "bater_silabas", "ages": ["fourFive", "six", "sevenTen"], "narration": "st_palmas_iara", "backlog": "US143", "params": {"maxSyllables": 4}}
       ]
     },

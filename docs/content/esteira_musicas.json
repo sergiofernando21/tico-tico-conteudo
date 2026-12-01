@@ -1,0 +1,33 @@
+{
+  "_sobre": "Melodias de domínio público para a Esteira da Iara. Notas: grau:batidas (0 = dó4, 1 = ré, ... 7 = dó5, 9 = mi5; '-' = pausa). 'revisar': true não aparece no app até alguém conferir de ouvido (tools/musica/previa_esteira.py gera a prévia).",
+  "musicas": [
+    {
+      "id": "brilha",
+      "titulo": "Brilha, brilha, estrelinha",
+      "icone": "estrela",
+      "revisar": false,
+      "notas": "0:1 0:1 4:1 4:1 5:1 5:1 4:2 3:1 3:1 2:1 2:1 1:1 1:1 0:2 4:1 4:1 3:1 3:1 2:1 2:1 1:2 4:1 4:1 3:1 3:1 2:1 2:1 1:2 0:1 0:1 4:1 4:1 5:1 5:1 4:2 3:1 3:1 2:1 2:1 1:1 1:1 0:2"
+    },
+    {
+      "id": "ciranda",
+      "titulo": "Ciranda, cirandinha",
+      "icone": "roda",
+      "revisar": true,
+      "notas": "4:1 4:1 2:1 0:1 4:1 4:1 2:2 1:1 1:1 1:1 2:1 3:1 2:1 1:2 4:1 4:1 2:1 0:1 4:1 4:1 2:2 1:1 1:1 2:1 3:1 1:1 1:1 0:2"
+    },
+    {
+      "id": "atirei",
+      "titulo": "Atirei o pau no gato",
+      "icone": "gato",
+      "revisar": true,
+      "notas": "4:1 3:1 2:1 1:1 2:1 3:1 4:1 4:1 4:2 1:1 2:1 3:1 3:1 3:2 2:1 3:1 4:1 4:1 4:2 4:1 5:1 4:1 3:1 3:2 2:1 3:1 2:1 1:1 1:2 4:1 3:1 2:1 1:1 2:1 3:1 4:1 2:1 0:2"
+    },
+    {
+      "id": "peixe_vivo",
+      "titulo": "Peixe vivo",
+      "icone": "peixe",
+      "revisar": true,
+      "notas": "0:1 1:1 2:1 2:1 2:1 3:1 4:1 2:1 3:1 3:1 3:1 2:1 1:1 1:1 0:2 0:1 1:1 2:1 2:1 2:1 3:1 4:1 2:1 3:1 3:1 3:1 2:1 1:1 1:1 0:2"
+    }
+  ]
+}
