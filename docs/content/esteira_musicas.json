@@ -1,5 +1,5 @@
 {
-  "_sobre": "Melodias de domínio público para a Esteira da Iara. Notas: grau:batidas (0 = dó4, 1 = ré, ... 7 = dó5, 9 = mi5; '-' = pausa). 'revisar': true não aparece no app até alguém conferir de ouvido (tools/musica/previa_esteira.py gera a prévia).",
+  "_sobre": "Melodias de domínio público para a Esteira e o Pianinho da Iara. Notas: grau:batidas (0 = dó4, 1 = ré, ... 7 = dó5, 9 = mi5; '-' = pausa). 'revisar': true não aparece no app até alguém conferir de ouvido (tools/musica/previa_esteira.py gera a prévia).",
   "musicas": [
     {
       "id": "brilha",
@@ -28,6 +28,41 @@
       "icone": "peixe",
       "revisar": true,
       "notas": "0:1 1:1 2:1 2:1 2:1 3:1 4:1 2:1 3:1 3:1 3:1 2:1 1:1 1:1 0:2 0:1 1:1 2:1 2:1 2:1 3:1 4:1 2:1 3:1 3:1 3:1 2:1 1:1 1:1 0:2"
+    },
+    {
+      "id": "marcha_soldado",
+      "titulo": "Marcha, soldado",
+      "icone": "soldado",
+      "revisar": true,
+      "notas": "4:1 4:1 4:1 2:1 0:2 1:1 1:1 1:1 2:1 3:1 1:2 4:1 4:1 4:1 4:1 5:1 4:1 2:1 1:1 1:1 1:1 2:1 1:1 0:2"
+    },
+    {
+      "id": "cai_balao",
+      "titulo": "Cai, cai, balão",
+      "icone": "balao",
+      "revisar": true,
+      "notas": "4:1 4:1 2:2 4:1 4:1 2:2 3:1 3:1 2:1 1:1 0:2 4:1 4:1 2:2 3:1 3:1 1:2 2:1 2:1 0:2 0:1 1:1 2:1 3:1 2:1 1:1 0:2"
+    },
+    {
+      "id": "sapo",
+      "titulo": "O sapo não lava o pé",
+      "icone": "sapo",
+      "revisar": true,
+      "notas": "0:1 0:1 1:1 2:1 2:1 2:1 1:1 0:2 1:1 1:1 2:1 3:1 3:1 2:1 1:2 4:1 4:1 4:1 4:1 5:1 4:1 3:1 2:2 1:1 1:1 2:1 3:1 2:1 1:1 0:2 4:1 2:1 0:2"
+    },
+    {
+      "id": "borboletinha",
+      "titulo": "Borboletinha",
+      "icone": "borboleta",
+      "revisar": true,
+      "notas": "4:1 2:1 4:1 2:1 4:2 4:1 2:1 4:1 2:1 4:2 3:1 3:1 3:1 3:1 3:1 3:1 2:1 1:1 1:1 1:1 2:1 0:2 4:1 2:1 4:1 2:1 3:1 3:1 1:2 3:1 3:1 3:1 1:1 2:1 2:1 2:1 1:1 2:1 1:1 0:2"
+    },
+    {
+      "id": "escravos_jo",
+      "titulo": "Escravos de Jó",
+      "icone": "jo",
+      "revisar": true,
+      "notas": "0:1 0:1 0:1 1:1 2:1 2:1 2:1 3:1 4:1 4:2 4:1 3:1 2:1 2:1 1:1 1:1 0:2 0:1 1:1 2:1 2:1 1:1 2:1 3:1 4:1 4:1 3:1 2:1 1:1 1:1 0:2"
     }
   ]
 }
