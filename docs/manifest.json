@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "contentVersion": 202612020849,
+ "contentVersion": 202612020919,
  "files": [
   {
    "path": "content/bncc.json",
@@ -14,8 +14,8 @@
   },
   {
    "path": "content/falas.json",
-   "sha256": "750bf42c5a7c72dcd2362e4bcf9703cd8b5f77760f38fd063bb8a5f0f9e6bc02",
-   "bytes": 146354
+   "sha256": "abe3edb26d75da9e04aff382ccaebacd9813c1d79861b00d897b260c78720c4c",
+   "bytes": 146930
   },
   {
    "path": "content/perguntas_boto.json",
@@ -24,8 +24,8 @@
   },
   {
    "path": "content/radio.json",
-   "sha256": "a943ec7e65ed6a89b31df6c3d4f86fc67585da15c2b16706d44242c17a64ad0e",
-   "bytes": 1306
+   "sha256": "b02a81fa77a5e30d326a8641f3700f0642c401b877f5b0baa783c9c3f1fcc2bb",
+   "bytes": 2261
   },
   {
    "path": "content/worlds.json",
@@ -596,6 +596,51 @@
    "path": "art/instrumentos/zabumba.svg",
    "sha256": "b6e30835741c87d6503ff69f5a94ee4643f2156f60c4e88050de63dbbef34d64",
    "bytes": 1038
+  },
+  {
+   "path": "music/cantiga_atirei.mp3",
+   "sha256": "5d72cf93f17f32ebf5501c0a7a9b98ea9962e5abe7548addc8ec1c07fc30b9ca",
+   "bytes": 459590
+  },
+  {
+   "path": "music/cantiga_borboletinha.mp3",
+   "sha256": "c47b19741218f0e9912be2d0a4799b6a719c35409a16c8063db974dfa6bd4c15",
+   "bytes": 468785
+  },
+  {
+   "path": "music/cantiga_brilha.mp3",
+   "sha256": "bfb4be3795a8202848f3dae431247e6eff0853d185d508a793f16fd328e6a763",
+   "bytes": 496579
+  },
+  {
+   "path": "music/cantiga_cai_balao.mp3",
+   "sha256": "76b1e0b25ffb92a1461b0f92a67a3e138b75f2c755a54c22ecf63e16a2bf5f63",
+   "bytes": 367430
+  },
+  {
+   "path": "music/cantiga_ciranda.mp3",
+   "sha256": "e115913dd5075c419cf75b40d583522e45998610b1a278e8f1bb64696f814056",
+   "bytes": 348830
+  },
+  {
+   "path": "music/cantiga_escravos_jo.mp3",
+   "sha256": "aa6518336a4d3c04bdcc8a7361e8cf15fbb967e594a1fea4a59476574439ed7a",
+   "bytes": 367430
+  },
+  {
+   "path": "music/cantiga_marcha_soldado.mp3",
+   "sha256": "c33602d16be186cfe976163f0cc01c74edcc2b387df05bf7ee2112f6172a4c45",
+   "bytes": 302646
+  },
+  {
+   "path": "music/cantiga_peixe_vivo.mp3",
+   "sha256": "2187dc74f01a9adb1a32cf8ae19bd83a0e1358a6af1f09bbb822123bf57d71ce",
+   "bytes": 348830
+  },
+  {
+   "path": "music/cantiga_sapo.mp3",
+   "sha256": "384d044d99bc68fa0002b41e00ed41df7c42f82bc7d3d67d79e1a6af431f6c53",
+   "bytes": 404210
   }
  ]
 }

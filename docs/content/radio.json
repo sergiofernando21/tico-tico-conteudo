@@ -2,7 +2,8 @@
   "schemaVersion": 1,
   "lists": {
     "dancar": "Para dançar",
-    "relaxar": "Para relaxar"
+    "relaxar": "Para relaxar",
+    "cantigas": "Cantigas"
   },
   "tracks": [
     { "id": "tema_caipora", "title": "Na Floresta da Caipora", "mascot": "caipora", "list": "dancar" },
@@ -16,6 +17,15 @@
     { "id": "musica_floresta", "title": "Floresta tranquila", "mascot": "caipora", "list": "relaxar" },
     { "id": "musica_cachoeira", "title": "Água da cachoeira", "mascot": "iara", "list": "relaxar" },
     { "id": "musica_trilha", "title": "Vaga-lumes", "mascot": "boitata", "list": "relaxar" },
-    { "id": "musica_mapa", "title": "Passeio pela ilha", "mascot": "caipora", "list": "relaxar" }
+    { "id": "musica_mapa", "title": "Passeio pela ilha", "mascot": "caipora", "list": "relaxar" },
+    { "id": "cantiga_brilha", "title": "Brilha, brilha, estrelinha", "mascot": "iara", "list": "cantigas" },
+    { "id": "cantiga_ciranda", "title": "Ciranda, cirandinha", "mascot": "iara", "list": "cantigas" },
+    { "id": "cantiga_atirei", "title": "Atirei o pau no gato", "mascot": "iara", "list": "cantigas" },
+    { "id": "cantiga_peixe_vivo", "title": "Peixe vivo", "mascot": "iara", "list": "cantigas" },
+    { "id": "cantiga_marcha_soldado", "title": "Marcha, soldado", "mascot": "iara", "list": "cantigas" },
+    { "id": "cantiga_cai_balao", "title": "Cai, cai, balão", "mascot": "iara", "list": "cantigas" },
+    { "id": "cantiga_sapo", "title": "O sapo não lava o pé", "mascot": "iara", "list": "cantigas" },
+    { "id": "cantiga_borboletinha", "title": "Borboletinha", "mascot": "iara", "list": "cantigas" },
+    { "id": "cantiga_escravos_jo", "title": "Escravos de Jó", "mascot": "iara", "list": "cantigas" }
   ]
 }
