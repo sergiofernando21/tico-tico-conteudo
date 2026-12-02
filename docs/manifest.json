@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "contentVersion": 202612012204,
+ "contentVersion": 202612012231,
  "files": [
   {
    "path": "content/esteira_musicas.json",
@@ -9,13 +9,13 @@
   },
   {
    "path": "content/falas.json",
-   "sha256": "154ba64f817da145d5b0289745fe7c2b7bc458121784e2c042b309516a5b01be",
-   "bytes": 56081
+   "sha256": "5f53b04096d4c9ea6a405bf8ec92ba5f2ce3eaadeddd6748a8b4f5eba6e16236",
+   "bytes": 136301
   },
   {
    "path": "content/perguntas_boto.json",
-   "sha256": "a3b0e4253db552b57f16563e0f3f5a4840fe71dddf9ff84ea1f7f769fccb5096",
-   "bytes": 34036
+   "sha256": "e139af5f135a0d2ff3bac8ddd013db21ec77a7a082454b1305afd2ef3ac38e0f",
+   "bytes": 306750
   },
   {
    "path": "content/radio.json",
@@ -24,8 +24,8 @@
   },
   {
    "path": "content/worlds.json",
-   "sha256": "5cfae7853ae99dca177415bfd8999f4da087c3257ae28403d5d91f8d5f97ed9f",
-   "bytes": 15276
+   "sha256": "6895b04edf9cae6810850551ec21b417edfd967e9a1c180e60fea9d3ebebd1de",
+   "bytes": 16087
   },
   {
    "path": "sfx/nota_0.mp3",
@@ -76,6 +76,36 @@
    "path": "sfx/nota_9.mp3",
    "sha256": "17ad5e67f3e05f5635f4232d67361e88738a0260c7e9ab6f0c87b410ac0bea2a",
    "bytes": 11643
+  },
+  {
+   "path": "art/bichos/cachorro.svg",
+   "sha256": "706ee2471f67b6fcdaed2b7dacf04b0e9c65857d25503feebdd3744588e21d1a",
+   "bytes": 1377
+  },
+  {
+   "path": "art/bichos/galinha.svg",
+   "sha256": "86803b2b815b15b476c47cc8640ce340b39be0d48c1decf52d89ad43e12cbc5c",
+   "bytes": 1142
+  },
+  {
+   "path": "art/bichos/gato.svg",
+   "sha256": "e186081cdb69d5309aca6d5f9e961af1454a7f3b3a275a824145332c79b253df",
+   "bytes": 1415
+  },
+  {
+   "path": "art/bichos/pato.svg",
+   "sha256": "b1d5828737da1acabcb0a6147e0e50b57e495dff2f7f44ad1ec89ca27525db7d",
+   "bytes": 976
+  },
+  {
+   "path": "art/bichos/sapo.svg",
+   "sha256": "e0f1598c3acf0ce8665e12fbbbf4059f45ee90cc639f31f44a271c7395a9a6a9",
+   "bytes": 1054
+  },
+  {
+   "path": "art/bichos/vaca.svg",
+   "sha256": "64875fee1288dfa3e4c401ae45e101aa455b505a11892755b73bd2f0c2c5d62d",
+   "bytes": 1446
   },
   {
    "path": "art/boto/ariranha.svg",

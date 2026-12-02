@@ -51,6 +51,10 @@
         {"id": "igual_diferente", "title": "Igual ou diferente?", "dynamic": "igual_diferente", "ages": ["fourFive", "six"], "narration": "st_igual_diferente", "backlog": "US109", "params": {"soundFocus": true}},
         {"id": "conchas", "title": "Conchas cantantes", "dynamic": "conchas", "ages": ["fourFive", "six", "sevenTen"], "narration": "st_conchas", "backlog": "US142", "params": {"soundFocus": true}},
         {"id": "esteira", "title": "Esteira da Iara", "dynamic": "esteira", "ages": ["six", "sevenTen"], "narration": "st_esteira", "backlog": "US146", "params": {"soundFocus": true}},
+        {"id": "quem_faz_som", "title": "Quem faz esse som?", "dynamic": "quem_faz_som", "ages": ["twoThree", "fourFive"], "narration": "st_quem_faz_som", "backlog": "US105", "params": {"soundFocus": true}},
+        {"id": "monte_banda", "title": "Monte a banda", "dynamic": "monte_banda", "ages": ["fourFive", "six", "sevenTen"], "narration": "st_monte_banda", "backlog": "US144", "params": {"soundFocus": true}},
+        {"id": "cante_iara", "title": "Cante com a Iara", "dynamic": "cante_iara", "ages": ["fourFive", "six", "sevenTen"], "narration": "st_cante_iara", "backlog": "US145", "params": {"soundFocus": true}},
+        {"id": "notas_pauta", "title": "Notas na pauta", "dynamic": "notas_pauta", "ages": ["sevenTen"], "narration": "st_notas_pauta", "backlog": "US147", "params": {"soundFocus": true}},
         {"id": "palmas_iara", "title": "Palmas das sílabas", "dynamic": "bater_silabas", "ages": ["fourFive", "six", "sevenTen"], "narration": "st_palmas_iara", "backlog": "US143", "params": {"maxSyllables": 4}}
       ]
     },
