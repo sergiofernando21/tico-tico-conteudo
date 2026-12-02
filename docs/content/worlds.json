@@ -68,6 +68,9 @@
         {"id": "quem_sou_eu", "title": "Quem sou eu?", "dynamic": "boto_quem", "ages": ["fourFive", "six", "sevenTen"], "narration": "st_quem_sou_eu", "backlog": "US149", "params": {}},
         {"id": "coloque_ordem", "title": "Coloque em ordem", "dynamic": "boto_ordem", "ages": ["six", "sevenTen"], "narration": "st_coloque_ordem", "backlog": "US150", "params": {}},
         {"id": "multipla_boto", "title": "Múltipla escolha", "dynamic": "boto_quiz", "ages": ["sevenTen"], "narration": "st_multipla_boto", "backlog": "US148", "params": {"mode": "multipla"}},
+        {"id": "onde_vive", "title": "Onde vive?", "dynamic": "onde_vive", "ages": ["fourFive", "six", "sevenTen"], "narration": "st_onde_vive", "backlog": "US151", "params": {}},
+        {"id": "pergunta_dia", "title": "Pergunta do dia", "dynamic": "pergunta_dia", "ages": ["fourFive", "six", "sevenTen"], "narration": "st_pergunta_dia", "backlog": "US154", "params": {}},
+        {"id": "desafio_familia", "title": "Desafio em família", "dynamic": "desafio_familia", "ages": ["fourFive", "six", "sevenTen"], "narration": "st_desafio_familia", "backlog": "US153", "params": {}},
         {"id": "bonus_relampago", "title": "Rodada relâmpago", "dynamic": "boto_quiz", "ages": ["six", "sevenTen"], "narration": "st_bonus_relampago", "backlog": "US152", "bonus": true, "params": {"mode": "relampago"}}
       ]
     },
@@ -82,6 +85,8 @@
         {"id": "fogo_desenha", "title": "O fogo desenha", "dynamic": "fogo_desenha", "ages": ["twoThree", "fourFive"], "narration": "st_fogo_desenha", "backlog": "US115", "params": {}},
         {"id": "liga_pontos", "title": "Liga os pontos", "dynamic": "liga_pontos", "ages": ["fourFive", "six", "sevenTen"], "narration": "st_liga_pontos", "backlog": "US116", "params": {}},
         {"id": "pinte_numeros", "title": "Pinte por números", "dynamic": "pinte_numeros", "ages": ["fourFive", "six"], "narration": "st_pinte_numeros", "backlog": "US117", "params": {}},
+        {"id": "atelie_texturas", "title": "Ateliê de texturas", "dynamic": "pinta_toque", "ages": ["fourFive", "six", "sevenTen"], "narration": "st_atelie_texturas", "backlog": "US155", "params": {"textures": true}},
+        {"id": "aprenda_desenhar", "title": "Aprenda a desenhar", "dynamic": "aprenda_desenhar", "ages": ["fourFive", "six", "sevenTen"], "narration": "st_aprenda_desenhar", "backlog": "US159", "params": {}},
         {"id": "formas", "title": "Desenhe com formas", "dynamic": "formas", "ages": ["fourFive", "six", "sevenTen"], "narration": "st_formas", "backlog": "US158", "params": {}},
         {"id": "espelho", "title": "Espelho", "dynamic": "grade_arte", "ages": ["fourFive", "six", "sevenTen"], "narration": "st_espelho", "backlog": "US157", "params": {"mode": "espelho"}},
         {"id": "quadriculado", "title": "Copie no quadriculado", "dynamic": "grade_arte", "ages": ["six", "sevenTen"], "narration": "st_quadriculado", "backlog": "US160", "params": {"mode": "copia"}},

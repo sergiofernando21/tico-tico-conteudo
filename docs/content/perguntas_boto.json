@@ -1203,5 +1203,91 @@
    ],
    "consultado": "2026-12-01"
   }
+ ],
+ "onde_vive": [
+  {
+   "id": "ov_boto",
+   "arte": "art/cenas/boto_salto.svg",
+   "nome": "Boto-cor-de-rosa",
+   "lugar": "rio",
+   "explicacao": "O boto-cor-de-rosa vive nos rios da Amazônia.",
+   "fonte": {
+    "titulo": "ICMBio — Mamíferos aquáticos amazônicos (PAN)",
+    "url": "https://www.icmbio.gov.br/cma/images/stories/Pan-mamaquatc/Sumário_-_Mami-Aquático.pdf"
+   },
+   "consultado": "2026-12-01"
+  },
+  {
+   "id": "ov_ariranha",
+   "arte": "art/boto/ariranha.svg",
+   "nome": "Ariranha",
+   "lugar": "rio",
+   "explicacao": "A ariranha vive nos rios: mergulha para pegar peixes. As maiores famílias estão na Amazônia e no Pantanal.",
+   "fonte": {
+    "titulo": "ICMBio — Mamíferos aquáticos amazônicos (PAN)",
+    "url": "https://www.icmbio.gov.br/cma/images/stories/Pan-mamaquatc/Sumário_-_Mami-Aquático.pdf"
+   },
+   "consultado": "2026-12-01"
+  },
+  {
+   "id": "ov_peixe_boi",
+   "arte": "art/boto/peixe_boi.svg",
+   "nome": "Peixe-boi-da-amazônia",
+   "lugar": "rio",
+   "explicacao": "O peixe-boi-da-amazônia só vive nos rios da Amazônia. Existe outro peixe-boi que vive no mar!",
+   "fonte": {
+    "titulo": "ICMBio — Mamíferos aquáticos amazônicos (PAN)",
+    "url": "https://www.icmbio.gov.br/cma/images/stories/Pan-mamaquatc/Sumário_-_Mami-Aquático.pdf"
+   },
+   "consultado": "2026-12-01"
+  },
+  {
+   "id": "ov_baleia",
+   "arte": "art/boto/baleia.svg",
+   "nome": "Baleia-jubarte",
+   "lugar": "mar",
+   "explicacao": "A baleia-jubarte vive no mar. Ela vem até o litoral do Brasil para ter filhotes.",
+   "fonte": {
+    "titulo": "ICMBio — Cetáceos marinhos ameaçados (PAN, sumário)",
+    "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-cetaceos-marinhos/1-ciclo/pan-cetaceos-marinhos-sumario.pdf"
+   },
+   "consultado": "2026-12-01"
+  },
+  {
+   "id": "ov_tartaruga",
+   "arte": "art/boto/tartaruga_marinha.svg",
+   "nome": "Tartaruga-marinha",
+   "lugar": "mar",
+   "explicacao": "A tartaruga-marinha vive no mar e vai até a praia só para botar ovos. No Brasil existem cinco espécies.",
+   "fonte": {
+    "titulo": "ICMBio — Tartarugas marinhas (PAN, sumário)",
+    "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-tartarugas-marinhas/2-ciclo/pan-tartarugas-sumario.pdf"
+   },
+   "consultado": "2026-12-01"
+  },
+  {
+   "id": "ov_onca",
+   "arte": "art/boto/onca.svg",
+   "nome": "Onça-pintada",
+   "lugar": "mata",
+   "explicacao": "A onça-pintada vive nas matas e florestas. A maioria das onças do Brasil está na Amazônia.",
+   "fonte": {
+    "titulo": "ICMBio — Ficha da onça-pintada",
+    "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/programa-de-manejo-populacional/onca-pintada/ficha-panthera-onca.pdf"
+   },
+   "consultado": "2026-12-01"
+  },
+  {
+   "id": "ov_mico",
+   "arte": "art/cenas/mico.svg",
+   "nome": "Mico-leão-dourado",
+   "lugar": "mata",
+   "explicacao": "O mico-leão-dourado vive nas árvores da Mata Atlântica.",
+   "fonte": {
+    "titulo": "ICMBio — Ficha do mico-leão-dourado",
+    "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/programa-de-manejo-populacional/mico-leao-dourado/ficha-leontopithecus-rosalia.pdf"
+   },
+   "consultado": "2026-12-01"
+  }
  ]
 }

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200"><defs><clipPath id="lugar_mata_c"><rect x="8" y="8" width="184" height="184" rx="28"/></clipPath></defs><g clip-path="url(#lugar_mata_c)">
+<rect x="8" y="8" width="184" height="184" rx="28" fill="#E6F4D9" stroke="#1F2A44" stroke-width="3"/>
+<g fill="#6E4429"><rect x="44" y="110" width="12" height="70"/><rect x="132" y="100" width="12" height="80"/><rect x="92" y="120" width="10" height="60"/></g>
+<g fill="#2E8B57"><circle cx="50" cy="96" r="34"/><circle cx="138" cy="84" r="38"/><circle cx="97" cy="110" r="24"/></g>
+<g fill="#3FA36B"><circle cx="40" cy="84" r="14"/><circle cx="126" cy="70" r="16"/></g>
+<path d="M8 176 C 40 168, 70 182, 100 174 C 130 166, 160 180, 192 172 L 192 192 L 8 192 Z" fill="#4E9A3A"/>
+<path d="M160 160 C 168 140, 178 140, 182 150 C 176 152, 170 156, 166 166 Z" fill="#E53935"/>
+</g><rect x="8" y="8" width="184" height="184" rx="28" fill="none" stroke="#1F2A44" stroke-width="3"/></svg>

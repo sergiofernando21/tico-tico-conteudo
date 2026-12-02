@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "contentVersion": 202612012107,
+ "contentVersion": 202612012204,
  "files": [
   {
    "path": "content/esteira_musicas.json",
@@ -9,13 +9,13 @@
   },
   {
    "path": "content/falas.json",
-   "sha256": "cf4c28b98d22b104fd63d02ab763e00409b29e1f5572759857d9e1b16134266a",
-   "bytes": 52334
+   "sha256": "154ba64f817da145d5b0289745fe7c2b7bc458121784e2c042b309516a5b01be",
+   "bytes": 56081
   },
   {
    "path": "content/perguntas_boto.json",
-   "sha256": "482f4f2ccacf944e2144f1dc5ac128e684a4de8d2d900830a037d10fac626f15",
-   "bytes": 30793
+   "sha256": "a3b0e4253db552b57f16563e0f3f5a4840fe71dddf9ff84ea1f7f769fccb5096",
+   "bytes": 34036
   },
   {
    "path": "content/radio.json",
@@ -24,8 +24,8 @@
   },
   {
    "path": "content/worlds.json",
-   "sha256": "bab04b1cd31f68bda8bd21442a17eeda10ebe57fb814180ff91ababd9825970b",
-   "bytes": 14267
+   "sha256": "5cfae7853ae99dca177415bfd8999f4da087c3257ae28403d5d91f8d5f97ed9f",
+   "bytes": 15276
   },
   {
    "path": "sfx/nota_0.mp3",
@@ -83,9 +83,29 @@
    "bytes": 1313
   },
   {
+   "path": "art/boto/baleia.svg",
+   "sha256": "944220b23932974237ff84973fe3fec0c9181d6a4dc4e7620e5e4f54f18c77da",
+   "bytes": 1206
+  },
+  {
    "path": "art/boto/lua.svg",
    "sha256": "2c9bb35f1776e3e98b729cd9daeef81268d962bb5ed4ed9011107bbcd7533e53",
    "bytes": 545
+  },
+  {
+   "path": "art/boto/lugar_mar.svg",
+   "sha256": "2abf2974a885a15b22042641930f5678a838936894557e9be4dbea368e34993c",
+   "bytes": 821
+  },
+  {
+   "path": "art/boto/lugar_mata.svg",
+   "sha256": "bdc58bcfa7467478374fde5478bb6720b69c54ba6bb8153b336194b8d9bf39d4",
+   "bytes": 1007
+  },
+  {
+   "path": "art/boto/lugar_rio.svg",
+   "sha256": "f4e6e631bdeb999987c69ad81c4f610ec7b7bbff8e8776acc3c2961725778654",
+   "bytes": 1069
   },
   {
    "path": "art/boto/onca.svg",
@@ -101,6 +121,11 @@
    "path": "art/boto/sol.svg",
    "sha256": "339f1cfeda387fd13bc5073068305e388a4e09725e2d565d45d00f8ae9fc902b",
    "bytes": 1425
+  },
+  {
+   "path": "art/boto/tartaruga_marinha.svg",
+   "sha256": "6ee07d2a3f82b4ebe48a23beda1af178b5c76524efac9eb04d9cd415b724ba11",
+   "bytes": 1331
   },
   {
    "path": "art/boto/terra.svg",
