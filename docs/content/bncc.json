@@ -1,0 +1,372 @@
+{
+ "nota": "Ligação orientativa entre as atividades do Tico-Tico e a BNCC (Educação Infantil, Ensino Fundamental e o complemento de Computação). Resumos com palavras nossas; confira os códigos e o texto oficial com a escola ou o terapeuta.",
+ "fonte": "http://basenacionalcomum.mec.gov.br/",
+ "habilidades": {
+  "EI02ET07": "Contar oralmente objetos e pessoas em diferentes contextos.",
+  "EI02TS03": "Usar diferentes fontes sonoras em brincadeiras cantadas e músicas.",
+  "EI03ET01": "Comparar objetos observando suas propriedades.",
+  "EI03ET03": "Buscar informações para responder perguntas sobre a natureza e os seres vivos.",
+  "EI03ET05": "Classificar objetos e figuras por semelhanças e diferenças.",
+  "EI03ET07": "Relacionar números a quantidades; antes, depois e entre numa sequência.",
+  "EI03EF02": "Brincar com canções, rimas, aliterações e ritmos.",
+  "EI03EF04": "Recontar histórias e organizar a sequência dos fatos.",
+  "EI03EF09": "Levantar hipóteses sobre a escrita e escrever espontaneamente.",
+  "EI03TS01": "Usar sons de objetos e instrumentos em brincadeiras e criações musicais.",
+  "EI03TS02": "Expressar-se por desenho, pintura e outras linguagens visuais.",
+  "EI03TS03": "Reconhecer qualidades do som: intensidade, duração, altura e timbre.",
+  "EI03CG05": "Coordenar habilidades manuais em situações diversas.",
+  "EI03CO01": "Reconhecer padrões de repetição (BNCC Computação).",
+  "EI03CO02": "Expressar as etapas de uma tarefa de forma ordenada (BNCC Computação).",
+  "EI03CO03": "Brincar de executar algoritmos com objetos e o próprio corpo (BNCC Computação).",
+  "EF01MA01": "Usar números naturais como indicador de quantidade ou de ordem.",
+  "EF01MA02": "Contar de maneira exata ou aproximada.",
+  "EF01MA03": "Estimar e comparar quantidades de dois conjuntos.",
+  "EF01MA04": "Contar e registrar quantidades até 100.",
+  "EF01MA06": "Construir fatos básicos da adição.",
+  "EF01MA07": "Compor e decompor números de até duas ordens.",
+  "EF01MA08": "Resolver problemas de juntar, acrescentar, separar e retirar.",
+  "EF01MA09": "Organizar e ordenar objetos por atributos.",
+  "EF01MA10": "Descobrir os elementos que faltam em sequências e padrões.",
+  "EF01MA14": "Identificar e nomear figuras planas.",
+  "EF01MA16": "Relatar a sequência de acontecimentos de um dia.",
+  "EF02MA01": "Comparar e ordenar números naturais até a centena.",
+  "EF02MA05": "Construir fatos de adição e subtração para o cálculo mental ou escrito.",
+  "EF02MA06": "Resolver problemas de adição e subtração.",
+  "EF02MA07": "Resolver problemas de multiplicação (por 2, 3, 4 e 5).",
+  "EF02MA19": "Medir a duração de intervalos de tempo e registrar horários.",
+  "EF03MA07": "Resolver problemas de multiplicação (por 2, 3, 4, 5 e 10).",
+  "EF03MA11": "Compreender a ideia de igualdade entre sentenças.",
+  "EF03MA22": "Ler e registrar horários em relógios analógicos e digitais.",
+  "EF04MA09": "Reconhecer as frações unitárias mais usuais.",
+  "EF04MA14": "Perceber que a igualdade se mantém ao somar ou tirar o mesmo número dos dois lados.",
+  "EF01LP02": "Escrever palavras de forma alfabética, espontaneamente ou por ditado.",
+  "EF01LP04": "Distinguir as letras do alfabeto de outros sinais gráficos.",
+  "EF01LP05": "Reconhecer a escrita alfabética como representação dos sons da fala.",
+  "EF01LP06": "Segmentar oralmente palavras em sílabas.",
+  "EF01LP07": "Identificar fonemas e sua representação por letras.",
+  "EF01LP08": "Relacionar sílabas e fonemas à sua representação escrita.",
+  "EF01LP13": "Comparar sons iniciais, mediais e finais das palavras (rimas).",
+  "EF12LP01": "Ler palavras novas com precisão na decodificação.",
+  "EF15AR04": "Experimentar desenho, pintura e outras formas de expressão visual.",
+  "EF15AR13": "Apreciar diversas formas e gêneros musicais.",
+  "EF15AR14": "Explorar elementos da música: altura, intensidade, timbre, melodia e ritmo.",
+  "EF15AR15": "Explorar fontes sonoras diversas.",
+  "EF15AR16": "Explorar registros musicais, inclusive a partitura convencional.",
+  "EF02CI04": "Descrever características de plantas e animais do cotidiano.",
+  "EF03CI04": "Identificar o modo de vida dos animais (o que comem, como se deslocam).",
+  "EF01CO01": "Organizar objetos por características (BNCC Computação).",
+  "EF01CO02": "Identificar e seguir sequências de passos para resolver problemas (BNCC Computação).",
+  "EF02CO02": "Criar e simular algoritmos com repetições simples (BNCC Computação).",
+  "EF03CO01": "Associar verdadeiro e falso a sentenças lógicas (BNCC Computação).",
+  "EF03CO02": "Criar e simular algoritmos com repetição e condição (BNCC Computação)."
+ },
+ "dinamicas": {
+  "reconhecer_numero": [
+   "EI03ET07",
+   "EF01MA01"
+  ],
+  "reconhecer_letra": [
+   "EI03EF09",
+   "EF01LP04"
+  ],
+  "contar_objetos": [
+   "EI02ET07",
+   "EI03ET07",
+   "EF01MA02"
+  ],
+  "ninho_ovos": [
+   "EI03ET07",
+   "EF01MA02"
+  ],
+  "sombra": [
+   "EI03ET05",
+   "EI03ET01"
+  ],
+  "quebra_cabeca": [
+   "EI03ET05",
+   "EI03CG05"
+  ],
+  "pinta_toque": [
+   "EI03TS02",
+   "EF15AR04"
+  ],
+  "liga_pontos": [
+   "EI03ET07",
+   "EI03CG05",
+   "EF01MA01"
+  ],
+  "qual_instrumento": [
+   "EI03TS03",
+   "EF15AR15"
+  ],
+  "contrastes": [
+   "EI03TS03",
+   "EF15AR14"
+  ],
+  "toque_junto": [
+   "EI03TS01",
+   "EF15AR14"
+  ],
+  "igual_diferente": [
+   "EI03TS03",
+   "EF15AR14"
+  ],
+  "conchas": [
+   "EI03TS03",
+   "EF15AR14"
+  ],
+  "trem_numeros": [
+   "EI03ET07",
+   "EF01MA10",
+   "EF01MA04"
+  ],
+  "quadro_100": [
+   "EF01MA04",
+   "EF02MA01"
+  ],
+  "conta_quadro": [
+   "EF01MA06",
+   "EF02MA05"
+  ],
+  "fogo_desenha": [
+   "EI03CG05",
+   "EI03TS02"
+  ],
+  "boto_quiz": [
+   "EI03ET03",
+   "EF02CI04",
+   "EF03CI04"
+  ],
+  "boto_cartas": [
+   "EI03ET03",
+   "EF02CI04",
+   "EF03CI04"
+  ],
+  "boto_quem": [
+   "EI03ET03",
+   "EF02CI04",
+   "EF03CI04"
+  ],
+  "onde_vive": [
+   "EI03ET03",
+   "EF02CI04",
+   "EF03CI04"
+  ],
+  "pergunta_dia": [
+   "EI03ET03",
+   "EF02CI04",
+   "EF03CI04"
+  ],
+  "desafio_familia": [
+   "EI03ET03",
+   "EF02CI04",
+   "EF03CI04"
+  ],
+  "boto_ordem": [
+   "EI03ET01",
+   "EF01MA09"
+  ],
+  "pinte_numeros": [
+   "EI03ET07",
+   "EF01MA01",
+   "EF15AR04"
+  ],
+  "grade_arte": [
+   "EF15AR04",
+   "EI03TS02"
+  ],
+  "formas": [
+   "EI03ET05",
+   "EF01MA14"
+  ],
+  "sudoku": [
+   "EI03ET05",
+   "EF01CO01",
+   "EF03CO01"
+  ],
+  "separe_regra": [
+   "EI03ET05",
+   "EF01MA09",
+   "EF01CO01"
+  ],
+  "memoria_regra": [
+   "EI03ET05",
+   "EF01CO01"
+  ],
+  "torre_cuias": [
+   "EF01CO02",
+   "EF02CO02"
+  ],
+  "labirinto": [
+   "EF01CO02",
+   "EF02CO02"
+  ],
+  "quem_mora": [
+   "EF03CO01"
+  ],
+  "macaco_comeu": [
+   "EF01MA08",
+   "EF02MA06"
+  ],
+  "esteira": [
+   "EI03TS03",
+   "EF15AR14"
+  ],
+  "cabos": [
+   "EI03ET05",
+   "EF01CO02"
+  ],
+  "quem_faz_som": [
+   "EI02TS03",
+   "EI03TS03"
+  ],
+  "caminho_caipora": [
+   "EI03CG05"
+  ],
+  "falta_letra": [
+   "EF01LP05",
+   "EF01LP07"
+  ],
+  "leia_copie": [
+   "EF01LP02",
+   "EF01LP08"
+  ],
+  "ditado": [
+   "EF01LP02",
+   "EF01LP07"
+  ],
+  "ligue_palavra": [
+   "EF12LP01",
+   "EF01LP08"
+  ],
+  "leia_encontre": [
+   "EF12LP01"
+  ],
+  "monte_palavra": [
+   "EF01LP06",
+   "EF01LP08"
+  ],
+  "caca_palavras": [
+   "EF01LP04",
+   "EF12LP01"
+  ],
+  "escrita_livre": [
+   "EI03EF09",
+   "EF01LP02"
+  ],
+  "monte_banda": [
+   "EI03TS01",
+   "EF15AR15"
+  ],
+  "cante_iara": [
+   "EI03EF02",
+   "EF15AR13"
+  ],
+  "notas_pauta": [
+   "EF15AR16"
+  ],
+  "aprenda_desenhar": [
+   "EI03TS02",
+   "EF15AR04"
+  ],
+  "canoas": [
+   "EF01CO02",
+   "EF03CO02"
+  ],
+  "tangram": [
+   "EF01MA14",
+   "EI03ET05"
+  ],
+  "programe_tuim": [
+   "EF02CO02",
+   "EF03CO02"
+  ],
+  "material_dourado": [
+   "EF01MA07",
+   "EF02MA05",
+   "EF02MA06"
+  ],
+  "tabuada_grade": [
+   "EF02MA07",
+   "EF03MA07"
+  ],
+  "fracoes": [
+   "EF04MA09"
+  ],
+  "probleminhas": [
+   "EF02MA06",
+   "EF02MA07"
+  ],
+  "relogio": [
+   "EF02MA19",
+   "EF03MA22"
+  ],
+  "balanca": [
+   "EF03MA11",
+   "EF04MA14"
+  ],
+  "cachos_10": [
+   "EF01MA07",
+   "EF01MA04"
+  ],
+  "dedos": [
+   "EI02ET07",
+   "EI03ET07"
+  ],
+  "opostos": [
+   "EI03ET01"
+  ],
+  "feirinha": [
+   "EI03ET07",
+   "EF01MA08"
+  ],
+  "trilha_pegadas": [
+   "EI03ET07",
+   "EF01MA01"
+  ],
+  "rimas": [
+   "EI03EF02",
+   "EF01LP13"
+  ],
+  "tracado": [
+   "EI03CG05",
+   "EF01LP04"
+  ],
+  "tracado_pre_escrita": [
+   "EI03CG05"
+  ],
+  "bingo": [
+   "EF01MA01",
+   "EF01MA04"
+  ],
+  "ordenar_rotina": [
+   "EF01MA16",
+   "EI03CO02",
+   "EI03EF04"
+  ],
+  "setas_tuim": [
+   "EF01CO02",
+   "EI03CO03"
+  ],
+  "comparar_quantidades": [
+   "EI03ET01",
+   "EI03ET07",
+   "EF01MA03"
+  ],
+  "bater_silabas": [
+   "EF01LP06",
+   "EI03EF02"
+  ],
+  "completar_padrao": [
+   "EI03CO01",
+   "EF01MA10"
+  ],
+  "memoria_tuim": [
+   "EI03ET05"
+  ],
+  "cruzadinha": [
+   "EF01LP02",
+   "EF12LP01"
+  ]
+ }
+}
