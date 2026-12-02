@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "contentVersion": 202612012039,
+ "contentVersion": 202612012107,
  "files": [
   {
    "path": "content/esteira_musicas.json",
@@ -9,8 +9,8 @@
   },
   {
    "path": "content/falas.json",
-   "sha256": "3b156cf5f54ceb4581d3da26ec1d5db5c8fd9b51a106befbb83d4cb3150c1b8e",
-   "bytes": 49925
+   "sha256": "cf4c28b98d22b104fd63d02ab763e00409b29e1f5572759857d9e1b16134266a",
+   "bytes": 52334
   },
   {
    "path": "content/perguntas_boto.json",
@@ -24,8 +24,8 @@
   },
   {
    "path": "content/worlds.json",
-   "sha256": "9ad4f80007e222e9d49f50e396b33127c6c1c21e2c1d0ea7bff333938f738f5f",
-   "bytes": 13551
+   "sha256": "bab04b1cd31f68bda8bd21442a17eeda10ebe57fb814180ff91ababd9825970b",
+   "bytes": 14267
   },
   {
    "path": "sfx/nota_0.mp3",

@@ -105,6 +105,10 @@
         {"id": "torre_cuias", "title": "Torre de cuias", "dynamic": "torre_cuias", "ages": ["six", "sevenTen"], "narration": "st_torre_cuias", "backlog": "US136", "params": {}},
         {"id": "labirinto", "title": "Labirinto de chaves", "dynamic": "labirinto", "ages": ["six", "sevenTen"], "narration": "st_labirinto", "backlog": "US139", "params": {}},
         {"id": "quem_mora", "title": "Quem mora onde?", "dynamic": "quem_mora", "ages": ["six", "sevenTen"], "narration": "st_quem_mora", "backlog": "US138", "params": {}},
+        {"id": "programe_tuim", "title": "Programe o Tuim 2.0", "dynamic": "programe_tuim", "ages": ["six", "sevenTen"], "narration": "st_programe_tuim", "backlog": "US131", "params": {}},
+        {"id": "cabos", "title": "Conecte os cabos", "dynamic": "cabos", "ages": ["fourFive", "six", "sevenTen"], "narration": "st_cabos", "backlog": "US134", "params": {}},
+        {"id": "canoas", "title": "Engarrafamento de canoas", "dynamic": "canoas", "ages": ["six", "sevenTen"], "narration": "st_canoas", "backlog": "US135", "params": {}},
+        {"id": "tangram", "title": "Tangram da fauna", "dynamic": "tangram", "ages": ["fourFive", "six", "sevenTen"], "narration": "st_tangram", "backlog": "US137", "params": {}},
         {"id": "bonus_padroes", "title": "Padrões do Tuim", "dynamic": "completar_padrao", "ages": ["twoThree", "fourFive", "six", "sevenTen"], "narration": "st_bonus_padroes", "backlog": "BONUS3", "bonus": true, "params": {"maxLevel": 3}},
         {"id": "bonus_memoria", "title": "Siga o Tuim", "dynamic": "memoria_tuim", "ages": ["twoThree", "fourFive", "six", "sevenTen"], "narration": "st_bonus_memoria", "backlog": "BONUS4", "bonus": true, "params": {"minLength": 2, "maxLength": 5}}
       ]
