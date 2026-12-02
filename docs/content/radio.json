@@ -11,7 +11,7 @@
     { "id": "tema_boto", "title": "Pergunta do Boto", "mascot": "boto", "list": "dancar" },
     { "id": "tema_boitata", "title": "Trilha de Luz", "mascot": "boitata", "list": "dancar" },
     { "id": "tema_tuim", "title": "Bip bip, bip bop", "mascot": "tuim", "list": "dancar" },
-    { "id": "musica_espacial", "title": "Zum, zum, lá vai o Tuim", "mascot": "tuim", "list": "dancar" },
+    { "id": "musica_espacial", "title": "A Viagem do Tuim", "mascot": "tuim", "list": "dancar" },
     { "id": "musica_bonus_caipora", "title": "Forró da Caipora", "mascot": "caipora", "list": "dancar" },
     { "id": "musica_bonus_tuim", "title": "Rock do Tuim", "mascot": "tuim", "list": "dancar" },
     { "id": "musica_floresta", "title": "Floresta tranquila", "mascot": "caipora", "list": "relaxar" },

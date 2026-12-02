@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "contentVersion": 202612020919,
+ "contentVersion": 202612020927,
  "files": [
   {
    "path": "content/bncc.json",
@@ -14,8 +14,8 @@
   },
   {
    "path": "content/falas.json",
-   "sha256": "abe3edb26d75da9e04aff382ccaebacd9813c1d79861b00d897b260c78720c4c",
-   "bytes": 146930
+   "sha256": "909985e94d8afdaaaa2509b0ed14ab430af8eb0836c51c467755f067e267a454",
+   "bytes": 146922
   },
   {
    "path": "content/perguntas_boto.json",
@@ -24,13 +24,23 @@
   },
   {
    "path": "content/radio.json",
-   "sha256": "b02a81fa77a5e30d326a8641f3700f0642c401b877f5b0baa783c9c3f1fcc2bb",
-   "bytes": 2261
+   "sha256": "2a9492d22e75a59c7cd37f1c206455861310b37815fdc6cfc3e44a5bafe6f650",
+   "bytes": 2253
   },
   {
    "path": "content/worlds.json",
    "sha256": "c45419a77733b0772fcb53faa21671d423576b96f53c3eced89beaf18e500b0d",
    "bytes": 18768
+  },
+  {
+   "path": "music/musica_abertura.mp3",
+   "sha256": "a12a0e8a503854ab1977e2c3d7da94ecaf6c3c333ee1b37d2b9d712df62f39ee",
+   "bytes": 568259
+  },
+  {
+   "path": "music/musica_mapa.mp3",
+   "sha256": "90bd44d02010ca8aadcba421abf5167c9f2a105a41f577676fe7ad0fb6fafc61",
+   "bytes": 800017
   },
   {
    "path": "sfx/nota_0.mp3",
@@ -641,6 +651,51 @@
    "path": "music/cantiga_sapo.mp3",
    "sha256": "384d044d99bc68fa0002b41e00ed41df7c42f82bc7d3d67d79e1a6af431f6c53",
    "bytes": 404210
+  },
+  {
+   "path": "music/musica_bonus_caipora.mp3",
+   "sha256": "6d55a4401ea0e14bf4224091eae9c0286a65c4e2a289cda24e10238e927033b9",
+   "bytes": 1200004
+  },
+  {
+   "path": "music/musica_bonus_tuim.mp3",
+   "sha256": "69e89e55672fb69bf8b6c4ff12a121c5d9b97c94c128f90be10f50dac08e4d00",
+   "bytes": 1549000
+  },
+  {
+   "path": "music/musica_cachoeira.mp3",
+   "sha256": "de8eb362e6e2cbf429668a991f7ac069cffed6bb4fcbb9a45fb8a613f04b4a53",
+   "bytes": 1475021
+  },
+  {
+   "path": "music/musica_espacial.mp3",
+   "sha256": "13a72be51472cd0dffb8786153f7d7889a7818459e20c67c87e72cba04c0488c",
+   "bytes": 1752965
+  },
+  {
+   "path": "music/musica_floresta.mp3",
+   "sha256": "68dc43a78a977a4560f3c5d4dfc09f7d07439b8ec0ee7fefc64d685858524439",
+   "bytes": 1119965
+  },
+  {
+   "path": "music/musica_ilha_relampago.mp3",
+   "sha256": "bbb6b43e5f4efc134d5cec6a764145db6dcae1d710aaed662ceb2961108c785d",
+   "bytes": 441617
+  },
+  {
+   "path": "music/musica_oficina.mp3",
+   "sha256": "81ac9b07d2d9a99261b299c826c153781445733d0e0c396ffd01a3d8a55c9720",
+   "bytes": 1395400
+  },
+  {
+   "path": "music/musica_trilha.mp3",
+   "sha256": "6e3155013e3bf1ece0529315d09a7885ab3c9e4ab26c4f6cb6c859d71fe8097e",
+   "bytes": 1416925
+  },
+  {
+   "path": "music/tema_tuim.mp3",
+   "sha256": "7dd299f82a592e2888b24bb4735d759da5db42144a807ecc8025e998f78fe1b0",
+   "bytes": 1560809
   }
  ]
 }
