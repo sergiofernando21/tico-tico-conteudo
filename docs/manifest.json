@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "contentVersion": 202612021008,
+ "contentVersion": 202612191942,
  "files": [
   {
    "path": "content/bncc.json",
@@ -14,8 +14,8 @@
   },
   {
    "path": "content/falas.json",
-   "sha256": "fa71725d70aa6906ce1ae79fb56172ba4ae5aad109e138367a4fa3dbb3e2385a",
-   "bytes": 146903
+   "sha256": "22648c626164c24e2fd59b39e564072446de6d27e912795a8603ab284328b2c6",
+   "bytes": 146971
   },
   {
    "path": "content/perguntas_boto.json",
@@ -41,6 +41,86 @@
    "path": "music/musica_mapa.mp3",
    "sha256": "90bd44d02010ca8aadcba421abf5167c9f2a105a41f577676fe7ad0fb6fafc61",
    "bytes": 800017
+  },
+  {
+   "path": "sfx/batida_forte.mp3",
+   "sha256": "a7e6318209e995b130de4e0a17306ee2691d468072fa1ca5a18f5180ee7d0c07",
+   "bytes": 3805
+  },
+  {
+   "path": "sfx/batida_fraca.mp3",
+   "sha256": "06156390c597234c950f289b4100ff2499e4aefb3b2743cedbeaef6c679677c8",
+   "bytes": 2969
+  },
+  {
+   "path": "sfx/bicho_cabra.mp3",
+   "sha256": "a93f4564e0ac1f636635ef15ab33e3f79b8f43ee10c4ce0810c50958b05f0927",
+   "bytes": 7358
+  },
+  {
+   "path": "sfx/bicho_cachorro.mp3",
+   "sha256": "6cf19f6b3786c72322d8924fad1262e56ce8c5744385d793555b574dc5f6123b",
+   "bytes": 4641
+  },
+  {
+   "path": "sfx/bicho_cavalo.mp3",
+   "sha256": "781f96252fb395a9e6d5b77e34260e9f831c33f12cb797237165906fdebe0d91",
+   "bytes": 12582
+  },
+  {
+   "path": "sfx/bicho_galinha.mp3",
+   "sha256": "891e2e9f9e17126360522d3ae7ae5296540da94a17f8da0c271b77706ae4a22e",
+   "bytes": 6940
+  },
+  {
+   "path": "sfx/bicho_gato.mp3",
+   "sha256": "f1cfba9590d9b008ffd8709780b7d738311abda97bbd0734a5f782c29caef304",
+   "bytes": 6104
+  },
+  {
+   "path": "sfx/bicho_ovelha.mp3",
+   "sha256": "21e4938d486940c0e37aff48d21476dfbfecc3fd4ff0186f17ff648954cc8335",
+   "bytes": 8612
+  },
+  {
+   "path": "sfx/bicho_passarinho.mp3",
+   "sha256": "c5d0566cdb934e7920a788eea0edf5e6dc5c8e9356ca291445fc624f726a0917",
+   "bytes": 5059
+  },
+  {
+   "path": "sfx/bicho_peixe.mp3",
+   "sha256": "a65e7534cd51f6952e22f9bf03a71411a6c70198a51295ffaf906e7083eaf7b4",
+   "bytes": 5686
+  },
+  {
+   "path": "sfx/bicho_porco.mp3",
+   "sha256": "4d62d2da011af0b1e94eefe7e5c5866af44ab613fe39f2d7549cbf3670d2f9c4",
+   "bytes": 6522
+  },
+  {
+   "path": "sfx/bicho_vaca.mp3",
+   "sha256": "046bb77f2fef26372cd16423fcee9b89408b5a059bec0f8b718bdc6e776488ae",
+   "bytes": 12582
+  },
+  {
+   "path": "sfx/concha_1.mp3",
+   "sha256": "484955d5df10292372f708f1cfb74038f963a313eefcdc9a6e8f49ad5cbc9f53",
+   "bytes": 5268
+  },
+  {
+   "path": "sfx/concha_2.mp3",
+   "sha256": "d8d0046fdf7926bd5622e720db0b585482bc8b32964d19dfd272dcfa0bd02d9b",
+   "bytes": 5268
+  },
+  {
+   "path": "sfx/concha_3.mp3",
+   "sha256": "e9da79ef34e3f6b43dfcfca40c4ea5d6a21766032a864747834122f772ced080",
+   "bytes": 5268
+  },
+  {
+   "path": "sfx/concha_4.mp3",
+   "sha256": "fef93ce5becdcb0637ad24def54d01eb2151479888869aa5216c908d4b265c09",
+   "bytes": 5268
   },
   {
    "path": "sfx/nota_0.mp3",
@@ -91,6 +171,26 @@
    "path": "sfx/nota_9.mp3",
    "sha256": "17ad5e67f3e05f5635f4232d67361e88738a0260c7e9ab6f0c87b410ac0bea2a",
    "bytes": 11643
+  },
+  {
+   "path": "sfx/ui_avancar.mp3",
+   "sha256": "1d4cac84c723948d241546499c5b6c0e779d9c58efa59b5d4769ba6902cdb153",
+   "bytes": 4014
+  },
+  {
+   "path": "sfx/ui_perfil.mp3",
+   "sha256": "a28e07ccc92a35085ac76e5cbdcdd80baf7a91999ee1eb8f4ebbf15407118256",
+   "bytes": 5268
+  },
+  {
+   "path": "sfx/ui_toque.mp3",
+   "sha256": "deb272527e9f27915701e60607942b294c170ece2469435f6ae7b4e7b2266dc6",
+   "bytes": 1088
+  },
+  {
+   "path": "sfx/ui_voltar.mp3",
+   "sha256": "87a206b106cff8aa7a812707f0f12e6f0421bae59091cb8e127a590669eed9f0",
+   "bytes": 4014
   },
   {
    "path": "art/bichos/cabra.svg",
@@ -204,8 +304,8 @@
   },
   {
    "path": "art/caipora/cacho_banana.svg",
-   "sha256": "4936f180f04169210418298c4d523f7f0b74d8c0a00c2ca1ace228f93f05ae24",
-   "bytes": 3773
+   "sha256": "a55127c308696133e3dc4705eec5a3e963c17c9bec76218aa1b121e337a2afc8",
+   "bytes": 3968
   },
   {
    "path": "art/caipora/cesta.svg",
@@ -299,8 +399,8 @@
   },
   {
    "path": "art/cenas/flor_bromelia.svg",
-   "sha256": "99c3f76f87f7b58a65d4ba7d66ca351501be5aa8803f24d113a2bdb69a12250e",
-   "bytes": 357
+   "sha256": "6965e3e00dfeeb29d5cd443d2773d600c0dca4d44f1ab272045d2d1715d7370a",
+   "bytes": 775
   },
   {
    "path": "art/cenas/flor_heliconia.svg",
@@ -419,13 +519,13 @@
   },
   {
    "path": "art/cenas/vagalume_aceso.svg",
-   "sha256": "ebf55e6324b94b9afaced242ff50c8fa604fb65b0a964f8ce5535b8fcf1e5ed5",
-   "bytes": 555
+   "sha256": "3b587a0884ef24d8d07fe0ae4d5ea0851bd38af9b6eac534f6f8275750fa3491",
+   "bytes": 685
   },
   {
    "path": "art/cenas/vagalume_apagado.svg",
-   "sha256": "cdfb722fb168f02909f0fb55f94ffc686ef88dac5bd69f3f4aa6eeebdd29b5ef",
-   "bytes": 193
+   "sha256": "334c4f596af660badad7e41425829fe116db19406bf06672ba4fb2e6931be0f8",
+   "bytes": 563
   },
   {
    "path": "art/cenas/vagao_amarelo.svg",
