@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "contentVersion": 202612201416,
+ "contentVersion": 202612201650,
  "files": [
   {
    "path": "content/bncc.json",
@@ -14,8 +14,8 @@
   },
   {
    "path": "content/falas.json",
-   "sha256": "57ff5a1795b101ffc5d1b79262cf9374e17c288c1f685d98c99b335f684f616a",
-   "bytes": 147565
+   "sha256": "58cb3a2243cb8c6a4016db2cc0bf8ab340466bfaefe717d934268d6c95782079",
+   "bytes": 147629
   },
   {
    "path": "content/perguntas_boto.json",
