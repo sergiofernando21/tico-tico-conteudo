@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "contentVersion": 202612191942,
+ "contentVersion": 202612192349,
  "files": [
   {
    "path": "content/bncc.json",
@@ -14,8 +14,8 @@
   },
   {
    "path": "content/falas.json",
-   "sha256": "22648c626164c24e2fd59b39e564072446de6d27e912795a8603ab284328b2c6",
-   "bytes": 146971
+   "sha256": "6f93578165e0027f91e241eb20ff2ae39cf17b7e801b4e232b45202dfb314269",
+   "bytes": 147110
   },
   {
    "path": "content/perguntas_boto.json",
@@ -121,6 +121,106 @@
    "path": "sfx/concha_4.mp3",
    "sha256": "fef93ce5becdcb0637ad24def54d01eb2151479888869aa5216c908d4b265c09",
    "bytes": 5268
+  },
+  {
+   "path": "sfx/inst_agogo.mp3",
+   "sha256": "3912ed3aecd475282e6b1517b98c385034a7caa93b59f097e2283aab54c223a0",
+   "bytes": 17389
+  },
+  {
+   "path": "sfx/inst_baixo.mp3",
+   "sha256": "7ff9de2822608b537a7c64894743de947e1dfb834af5273375f5c1e5f5ff807b",
+   "bytes": 17389
+  },
+  {
+   "path": "sfx/inst_bateria.mp3",
+   "sha256": "4eff99e4d5efe2311ea0b09e2d52f1de941ce0be7d25b59a237b87ca07185e55",
+   "bytes": 17389
+  },
+  {
+   "path": "sfx/inst_berimbau.mp3",
+   "sha256": "9b6f0e4774244dfb06245ea5f27f49b677014d8166dbe59b1d1ebb2e0d3d13cc",
+   "bytes": 17389
+  },
+  {
+   "path": "sfx/inst_chocalho.mp3",
+   "sha256": "dee5bcbb93d03e93e90962fcc44a304a0aa7e505a7d8fca28699b299193d5fc8",
+   "bytes": 17389
+  },
+  {
+   "path": "sfx/inst_cuica.mp3",
+   "sha256": "5b320faf1b0eb62a381b684bd78bac8597d855430b5edb3a07fd3b54e6959fb6",
+   "bytes": 17389
+  },
+  {
+   "path": "sfx/inst_flauta.mp3",
+   "sha256": "569b60bc626e195df72fb42fe676431e8a92c75adfb32d3286116c340339f419",
+   "bytes": 17389
+  },
+  {
+   "path": "sfx/inst_gaita.mp3",
+   "sha256": "dac5da7f93eb3c69cb0f6bcf47a15413477b9d45c8d086dce00fcd17f64bd053",
+   "bytes": 17389
+  },
+  {
+   "path": "sfx/inst_guitarra.mp3",
+   "sha256": "356172625a3ee0a936c1b418a992f30024b0d6e2c4f75c02d043c5bfbafe98bd",
+   "bytes": 17389
+  },
+  {
+   "path": "sfx/inst_harpa.mp3",
+   "sha256": "f32fe13a5a53c9e7f2e3fb42247821147b4235682dd7a81d7248bf3dadb10b0e",
+   "bytes": 17389
+  },
+  {
+   "path": "sfx/inst_pandeiro.mp3",
+   "sha256": "2f1e77ef5f906cb1e201d0df4be3ab6e2b4397215a60558e41030c45537ad9ec",
+   "bytes": 17389
+  },
+  {
+   "path": "sfx/inst_piano.mp3",
+   "sha256": "8b7ee75e367175342d8c9ca3160657e65997024f39372f3877e98955d3d95213",
+   "bytes": 17389
+  },
+  {
+   "path": "sfx/inst_sanfona.mp3",
+   "sha256": "58ad9a76b7be1cac49cb31c62b61879778039a6960acc8b8f92608ae3c0a2435",
+   "bytes": 17389
+  },
+  {
+   "path": "sfx/inst_saxofone.mp3",
+   "sha256": "c8a65ef8d08500d47043e0415947b198ba79f1cafd1b2ead158bb2ad17097053",
+   "bytes": 17389
+  },
+  {
+   "path": "sfx/inst_tambor.mp3",
+   "sha256": "81f0fad49fb3b881a114c00da098e01b7b7081b8823999da3f93331ce650515a",
+   "bytes": 17389
+  },
+  {
+   "path": "sfx/inst_triangulo.mp3",
+   "sha256": "07e771844d878722081b853bbf6f4478d00a1b35d79abce88e6700e2e463f836",
+   "bytes": 17389
+  },
+  {
+   "path": "sfx/inst_viola.mp3",
+   "sha256": "8cec5d82c37d214eab914f5fb28338fd3cbee02cf545f47bc79dd7024652899c",
+   "bytes": 17389
+  },
+  {
+   "path": "sfx/inst_violino.mp3",
+   "sha256": "9e6c08fa289708446e1227f24cf0a6b5120db94264cf003f2498db085423c58b",
+   "bytes": 17389
+  },
+  {
+   "path": "sfx/inst_xilofone.mp3",
+   "sha256": "d608b339726e966d4cd5a49da73b47ff9f05e1fa1312b7698ac2d91125e95694",
+   "bytes": 17389
+  },
+  {
+   "path": "sfx/inst_zabumba.mp3",
+   "sha256": "f1e3cc265bb3584ee55c280cb4025f8456c0e3046dc9966ca88842af1d5986b6",
+   "bytes": 17389
   },
   {
    "path": "sfx/nota_0.mp3",
