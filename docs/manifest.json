@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "contentVersion": 202612201334,
+ "contentVersion": 202612201416,
  "files": [
   {
    "path": "content/bncc.json",
@@ -9,13 +9,13 @@
   },
   {
    "path": "content/esteira_musicas.json",
-   "sha256": "b29db433e265f829efaa2bb2223310267cc8b6d961a48ea32dfd05245ae930bc",
-   "bytes": 2724
+   "sha256": "f2e8cdd357250018440fb32c1b9bcb6fc09ccd32346f136442a741c4ea80cacc",
+   "bytes": 4489
   },
   {
    "path": "content/falas.json",
-   "sha256": "95ab0a57c435f615345ab1d241cbdf0fa3bbad84aaeed849b58a2c1e505e4beb",
-   "bytes": 147472
+   "sha256": "57ff5a1795b101ffc5d1b79262cf9374e17c288c1f685d98c99b335f684f616a",
+   "bytes": 147565
   },
   {
    "path": "content/perguntas_boto.json",
@@ -809,13 +809,13 @@
   },
   {
    "path": "music/cantiga_atirei.mp3",
-   "sha256": "5d72cf93f17f32ebf5501c0a7a9b98ea9962e5abe7548addc8ec1c07fc30b9ca",
-   "bytes": 459590
+   "sha256": "e96e3cc3ce00e7a5dc471a172e5e292f2d0beea49c48579166cb79ad758f1e10",
+   "bytes": 293451
   },
   {
    "path": "music/cantiga_borboletinha.mp3",
-   "sha256": "c47b19741218f0e9912be2d0a4799b6a719c35409a16c8063db974dfa6bd4c15",
-   "bytes": 468785
+   "sha256": "62dd36c5f554427c11860dd28075fdd6a662e51d6866d8804dd1c73a0ac7db8e",
+   "bytes": 302646
   },
   {
    "path": "music/cantiga_brilha.mp3",
@@ -824,8 +824,8 @@
   },
   {
    "path": "music/cantiga_cai_balao.mp3",
-   "sha256": "76b1e0b25ffb92a1461b0f92a67a3e138b75f2c755a54c22ecf63e16a2bf5f63",
-   "bytes": 367430
+   "sha256": "9b8bd2fa7e792db481674419cbb73ff81109d039f47c22c33e4220b6f2de5734",
+   "bytes": 247266
   },
   {
    "path": "music/cantiga_ciranda.mp3",
@@ -834,23 +834,23 @@
   },
   {
    "path": "music/cantiga_escravos_jo.mp3",
-   "sha256": "aa6518336a4d3c04bdcc8a7361e8cf15fbb967e594a1fea4a59476574439ed7a",
-   "bytes": 367430
+   "sha256": "2b32c8c4ccf1e7a59f595ad23956ce62917f406962356421a179814ba397bf3b",
+   "bytes": 330440
   },
   {
    "path": "music/cantiga_marcha_soldado.mp3",
-   "sha256": "c33602d16be186cfe976163f0cc01c74edcc2b387df05bf7ee2112f6172a4c45",
-   "bytes": 302646
+   "sha256": "f715bd6fd5107bac25154415aa9a33530e37e55137e9394d6be96d5fae1f81c0",
+   "bytes": 191887
   },
   {
    "path": "music/cantiga_peixe_vivo.mp3",
-   "sha256": "2187dc74f01a9adb1a32cf8ae19bd83a0e1358a6af1f09bbb822123bf57d71ce",
-   "bytes": 348830
+   "sha256": "984a27a21770ecaa8407c278aeb06492ce0f33be4267a690f317d525591f9782",
+   "bytes": 335038
   },
   {
    "path": "music/cantiga_sapo.mp3",
-   "sha256": "384d044d99bc68fa0002b41e00ed41df7c42f82bc7d3d67d79e1a6af431f6c53",
-   "bytes": 404210
+   "sha256": "cbc3e3328a9050a7f032ad61a6033145f5064501ffb2a9c36a225cdad96a2d5b",
+   "bytes": 233474
   },
   {
    "path": "music/musica_bonus_caipora.mp3",
